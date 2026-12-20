@@ -1,5 +1,5 @@
 SCREEN RECORDING
-Attached. Recorded on a physical iPhone running the latest iOS with this build, starting from launch.
+Attached. Recorded on a physical iPhone with this build, starting from launch. The exact coordinates of the person recording are blurred for privacy.
 
 1. PURPOSE AND AUDIENCE
 Meltemi Astrophotography is a free, open-source (GNU GPLv3) planner for people who photograph the night sky, from beginners to professionals. It answers one question: when, tonight, is it dark enough to shoot? It shows twilight, the Moon and the Milky Way core for a chosen place, sets reminders from those times, and adds a shutter calculator, a gear guide, a packing list and short lessons.
