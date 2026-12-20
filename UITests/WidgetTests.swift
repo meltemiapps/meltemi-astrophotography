@@ -26,7 +26,7 @@ final class WidgetTests: XCTestCase {
         home.buttons["Add Widget"].firstMatch.tap()
         let search = home.searchFields.firstMatch
         XCTAssertTrue(search.waitForExistence(timeout: 15)); search.tap(); search.typeText("SKY at"); sleep(3)
-        let row = home.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'SKY at Night'")).allElementsBoundByIndex.last { $0.isHittable }
+        let row = home.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Meltemi Astro'")).allElementsBoundByIndex.last { $0.isHittable }
         XCTAssertNotNil(row); row?.tap(); sleep(6)
         for i in 0..<3 { shot("widget-\(i)"); home.swipeLeft(); sleep(3) }
     }

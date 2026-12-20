@@ -14,7 +14,7 @@ struct AlarmsView: View {
             if isDenied {
                 VStack(alignment: .leading, spacing: 10) {
                     Label("Notifications are off", systemImage: "bell.slash.fill").font(.headline).foregroundStyle(Color.brass)
-                    Text("Alarms cannot ring until you allow notifications for SKY at Night.").font(.subheadline)
+                    Text("Alarms cannot ring until you allow notifications for Meltemi Astro.").font(.subheadline)
                     Button("Open Settings") { if let u = URL(string: UIApplication.openSettingsURLString) { openURL(u) } }.buttonStyle(GlassButtonStyle())
                 }
                 .glassCard()
@@ -131,7 +131,7 @@ struct AlarmEditor: View {
                     Button("Play sound", systemImage: "speaker.wave.2.fill") { player.play(alarm.sound) }.disabled(alarm.sound.fileName == nil)
                     Button("Feel it on Apple Watch", systemImage: "applewatch.radiowaves.left.and.right") {
                         tapped += 1
-                        watchMessage = model.previewHaptic() ? "Sent to your watch." : "Open SKY at Night on your watch first. The iPhone vibrated instead."
+                        watchMessage = model.previewHaptic() ? "Sent to your watch." : "Open Meltemi Astro on your watch first. The iPhone vibrated instead."
                     }
                     if let watchMessage { Text(watchMessage).font(.caption).foregroundStyle(Color.mist) }
                 }

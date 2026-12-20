@@ -1,6 +1,6 @@
 # Privacy
 
-SKY at Night collects no data.
+Meltemi Astrophotography collects no data.
 
 - No tracking, no analytics, no advertising, no accounts and no servers of ours. The app contains no third-party code.
 - Astronomy, gear, theory, the calculators and alarms all work on the device without a connection.

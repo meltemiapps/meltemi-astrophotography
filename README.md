@@ -1,4 +1,4 @@
-# SKY at Night
+# Meltemi Astrophotography
 
 Astrophotography planner for iPhone, iPad and Apple Watch, by Meltemi Apps Ltd. For beginners and professionals.
 

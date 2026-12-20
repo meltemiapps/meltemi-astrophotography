@@ -150,7 +150,7 @@
     "Alarms are notifications on this device. They stay quiet when the iPhone is in Silent mode, so leave the ringer on for a night shoot. Nightly alarms are planned one week ahead: open the app once a week to keep them going." : {
 
     },
-    "Alarms cannot ring until you allow notifications for SKY at Night." : {
+    "Alarms cannot ring until you allow notifications for Meltemi Astro." : {
 
     },
     "All" : {
@@ -482,7 +482,7 @@
     "Live" : {
 
     },
-    "Live Activities are off. Switch them on for SKY at Night in the Settings app." : {
+    "Live Activities are off. Switch them on for Meltemi Astro in the Settings app." : {
 
     },
     "Local sidereal time" : {
@@ -630,7 +630,7 @@
     "Open" : {
 
     },
-    "Open SKY at Night on your watch first. The iPhone vibrated instead." : {
+    "Open Meltemi Astro on your watch first. The iPhone vibrated instead." : {
 
     },
     "Open Settings" : {
@@ -721,10 +721,10 @@
     "Rural to suburban" : {
 
     },
-    "SKY at Night" : {
+    "Meltemi Astrophotography" : {
 
     },
-    "SKY at Night is free software under the GNU General Public License, version 3 or later. You may use, study, share and change it." : {
+    "Meltemi Astrophotography is free software under the GNU General Public License, version 3 or later. You may use, study, share and change it." : {
 
     },
     "Save" : {

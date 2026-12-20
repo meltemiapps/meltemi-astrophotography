@@ -8,7 +8,7 @@ import Foundation
 enum ShootActivityController {
     /// Counts down to the next alarm, or to the next change of darkness. Returns the sentence to show to the person.
     static func start(_ model: AppModel) -> String {
-        guard ActivityAuthorizationInfo().areActivitiesEnabled else { return String(localized: "Live Activities are off. Switch them on for SKY at Night in the Settings app.") }
+        guard ActivityAuthorizationInfo().areActivitiesEnabled else { return String(localized: "Live Activities are off. Switch them on for Meltemi Astro in the Settings app.") }
         let now = Date.now, title: String, symbol: String, target: Date
         if let a = model.state.nextAlarm(after: now), a.date.timeIntervalSince(now) < 8 * 3600 { (title, symbol, target) = (a.alarm.title, a.alarm.kind.symbol, a.date) }
         else if let t = model.nextTwilight, t.date.timeIntervalSince(now) < 8 * 3600 { (title, symbol, target) = (t.kind.title, t.kind == .start ? "moon.stars.fill" : "sun.horizon.fill", t.date) }

@@ -79,7 +79,7 @@ struct TheoryView: View {
 struct SettingsView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
-    static let sourceURL = URL(string: "https://github.com/meltemiapps/sky-at-night")!
+    static let sourceURL = URL(string: "https://github.com/meltemiapps/meltemi-astrophotography")!
     private var version: String {
         let i = Bundle.main.infoDictionary ?? [:]
         return "\(i["CFBundleShortVersionString"] as? String ?? "") (\(i["CFBundleVersion"] as? String ?? ""))"
@@ -91,7 +91,7 @@ struct SettingsView: View {
                 Section {
                     HStack(spacing: 16) {
                         LogoView(size: 72)
-                        VStack(alignment: .leading, spacing: 2) { Text("SKY at Night").font(.title3.weight(.semibold)); Text("Version \(version)").font(.subheadline).foregroundStyle(Color.mist); Text("Meltemi Apps Ltd").font(.subheadline).foregroundStyle(Color.mist) }
+                        VStack(alignment: .leading, spacing: 2) { Text("Meltemi Astrophotography").font(.title3.weight(.semibold)); Text("Version \(version)").font(.subheadline).foregroundStyle(Color.mist); Text("Meltemi Apps Ltd").font(.subheadline).foregroundStyle(Color.mist) }
                     }
                 }
                 .listRowBackground(Color.aegeanTrench.opacity(0.7))
@@ -106,7 +106,7 @@ struct SettingsView: View {
                 }
                 .listRowBackground(Color.aegeanTrench.opacity(0.7))
                 Section("Licence and source code") {
-                    Text("SKY at Night is free software under the GNU General Public License, version 3 or later. You may use, study, share and change it.")
+                    Text("Meltemi Astrophotography is free software under the GNU General Public License, version 3 or later. You may use, study, share and change it.")
                     NavigationLink("Read the licence") { LicenceView() }.accessibilityIdentifier("licence")
                     Link("Source code on GitHub", destination: Self.sourceURL)
                 }
