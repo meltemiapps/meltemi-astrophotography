@@ -1,0 +1,212 @@
+[
+ {
+  "id": "exposure",
+  "title": "Exposure triangle for the night sky",
+  "symbol": "triangle",
+  "minutes": 5,
+  "summary": "Aperture, shutter and ISO when the light is almost gone.",
+  "remember": "Open the lens, use the longest time that keeps stars round, set ISO once, and collect many frames.",
+  "sections": [
+   {
+    "heading": "Aperture collects the light",
+    "body": "Open the lens as far as the corners allow. Going from f/2.8 to f/2 doubles the light on each pixel. Many lenses draw better stars one third to one stop down, so test yours on a star field and find the widest setting that keeps corner stars small.",
+    "points": [
+     "Wide landscapes: f/1.4 to f/2.8",
+     "Telephoto on a tracker: f/2 to f/4"
+    ]
+   },
+   {
+    "heading": "Shutter time is limited by the Earth",
+    "body": "The sky turns 15 arcseconds every second. On a fixed tripod stars become lines after a few seconds, sooner with longer lenses and smaller pixels. The 500 rule is a quick guess. The NPF rule also counts aperture and pixel size, and fits modern sensors better. A tracker removes the limit.",
+    "points": [
+     "Use the calculator in the Field Guide for your lens",
+     "Stars near the pole move more slowly than stars near the celestial equator"
+    ]
+   },
+   {
+    "heading": "ISO does not add light",
+    "body": "ISO only amplifies what the sensor has already recorded. Raise it until the camera’s read noise no longer matters, often ISO 1600 to 6400, and stop there. Higher values clip star colours and bring no extra detail.",
+    "points": [
+     "Shoot raw files",
+     "Judge the exposure by the histogram: its peak should stand clear of the left edge, at about a quarter to a third of the width"
+    ]
+   },
+   {
+    "heading": "Total time is what counts",
+    "body": "Noise falls with the square root of the total exposure. Four times as many frames give half the noise. Sixty frames of ten seconds beat one frame of thirty seconds.",
+    "points": [
+     "Start: 14 to 24 mm, f/2.8, ISO 3200, time from the NPF rule",
+     "Then add frames, not ISO"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "calibration",
+  "title": "Calibration frames",
+  "symbol": "square.stack.3d.up",
+  "minutes": 6,
+  "summary": "Darks, flats and biases remove what the camera adds.",
+  "remember": "Flats give the biggest improvement. Take them every time, before you take the camera off.",
+  "sections": [
+   {
+    "heading": "Darks remove heat and hot pixels",
+    "body": "Put the cap on and shoot with the same exposure time, ISO or gain and temperature as your pictures. Every bright dot in these frames comes from the sensor. Software averages them and takes the pattern away.",
+    "points": [
+     "20 to 30 frames",
+     "With a cooled camera you can build a library at home",
+     "With a normal camera take them at the end of the session, while it is still cold"
+    ]
+   },
+   {
+    "heading": "Flats remove dust and dark corners",
+    "body": "Photograph an evenly lit surface without moving focus or turning the camera. Flats record vignetting and dust shadows, so that software can divide them out.",
+    "points": [
+     "20 to 30 frames",
+     "Same focus, aperture, filter and camera angle as the pictures",
+     "Histogram peak near the middle",
+     "Dawn sky through a white T-shirt works, and so does a tablet showing white"
+    ]
+   },
+   {
+    "heading": "Biases record the read-out pattern",
+    "body": "Use the shortest shutter time with the cap on. Biases describe the electronics alone and are mostly used to calibrate the flats.",
+    "points": [
+     "50 or more frames, they take a minute",
+     "Some modern CMOS cameras behave badly at very short times. Take dark flats instead: the flat’s exposure time with the cap on"
+    ]
+   },
+   {
+    "heading": "Order of work",
+    "body": "Software does it for you: subtract the master dark from the pictures, subtract the bias or dark flat from the flats, then divide the pictures by the master flat.",
+    "points": [
+     "Free, open-source choice: Siril"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "scale",
+  "title": "Field of view and image scale",
+  "symbol": "viewfinder",
+  "minutes": 5,
+  "summary": "Match the focal length, the sensor and the sky.",
+  "remember": "Choose the target first, then the focal length that frames it, then check that the scale fits your seeing.",
+  "sections": [
+   {
+    "heading": "Field of view",
+    "body": "A shorter focal length or a larger sensor shows more sky. The field in degrees is 2 × arctan(sensor size ÷ (2 × focal length)). The full Moon is half a degree wide and the Andromeda Galaxy about three degrees, six Moons side by side.",
+    "points": [
+     "Milky Way arch: 14 to 24 mm",
+     "Andromeda and large nebulae: 135 to 400 mm",
+     "Most galaxies: 800 mm and more"
+    ]
+   },
+   {
+    "heading": "Image scale",
+    "body": "Image scale tells you how much sky falls on one pixel: 206.265 × pixel pitch in µm ÷ focal length in mm. The result is in arcseconds per pixel.",
+    "points": [
+     "3.76 µm pixels at 400 mm: 1.9 arcseconds per pixel",
+     "3.76 µm pixels at 2,032 mm: 0.38 arcseconds per pixel"
+    ]
+   },
+   {
+    "heading": "Sampling and seeing",
+    "body": "Air blurs stars to about 2 to 4 arcseconds on a normal night. A scale of one third to one half of that blur records all the detail there is. Finer sampling only spreads the light over more pixels, and coarser sampling makes stars blocky.",
+    "points": [
+     "Good range for most sites: 1 to 2 arcseconds per pixel",
+     "Wide-field lenses are always coarser, and that is fine",
+     "Drizzle and dithering can recover detail from coarse sampling"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alignment",
+  "title": "Polar alignment and autoguiding",
+  "symbol": "scope",
+  "minutes": 7,
+  "summary": "Let the mount follow the sky exactly.",
+  "remember": "Most trailing comes from loose parts, cable drag and balance. Check those before you change guiding settings.",
+  "sections": [
+   {
+    "heading": "Why align",
+    "body": "An equatorial mount cancels the Earth’s rotation when its axis points at the celestial pole. An error makes stars drift and the picture rotate around the guide star.",
+    "points": [
+     "Wide lenses on a tracker: within 5 to 10 arcminutes",
+     "Telescopes: within 1 to 2 arcminutes"
+    ]
+   },
+   {
+    "heading": "How to align",
+    "body": "Level the tripod and set the altitude to your latitude. In the north, Polaris lies about 0.6 degrees from the true pole, so place it on the correct spot of the reticle and not in the centre. In the south, use the faint trapezium in Octans around Sigma Octantis.",
+    "points": [
+     "Start in nautical twilight, as soon as Polaris shows",
+     "Plate-solving tools such as SharpCap, N.I.N.A. and ASIAIR measure the error for you",
+     "Check again after you load the telescope"
+    ]
+   },
+   {
+    "heading": "What guiding does",
+    "body": "A second camera watches one or more stars and sends small corrections to the mount. It removes the gear’s periodic error and slow drift, but it cannot fix wind, loose cables or a mount that carries too much.",
+    "points": [
+     "Guide exposures: 2 to 3 s for geared mounts, 0.5 to 1 s for strain-wave mounts",
+     "Total error below your image scale gives round stars",
+     "Balance slightly heavy to the east on geared mounts"
+    ]
+   },
+   {
+    "heading": "Dither",
+    "body": "Move the mount by a few pixels between frames. Hot pixels and pattern noise then land in a different place each time and disappear in the stack.",
+    "points": [
+     "Every frame for long exposures, every 3 to 5 frames for short ones"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "stacking",
+  "title": "Stacking and noise reduction",
+  "symbol": "square.3.layers.3d.down.right",
+  "minutes": 6,
+  "summary": "Turn many noisy frames into one clean picture.",
+  "remember": "Good data needs little processing. One more clear night helps more than any filter.",
+  "sections": [
+   {
+    "heading": "Why stacking works",
+    "body": "The signal from the sky is the same in every frame, while noise is random. The average of N frames keeps the signal and lowers the noise by the square root of N.",
+    "points": [
+     "4 frames: half the noise",
+     "16 frames: a quarter",
+     "100 frames: a tenth"
+    ]
+   },
+   {
+    "heading": "The steps",
+    "body": "Sort out bad frames first. Then calibrate, find the stars, align all frames to the best one, and combine them with rejection so that satellites and aircraft vanish.",
+    "points": [
+     "Throw away frames with clouds, trails or poor focus",
+     "Sigma clipping needs at least 10 to 15 frames",
+     "Landscapes: stack sky and foreground separately and blend them"
+    ]
+   },
+   {
+    "heading": "Stretch",
+    "body": "A stacked file is linear and looks black. Remove gradients and set the colour while it is still linear, then brighten it in several small steps. Protect the star cores so that they keep their colour.",
+    "points": [
+     "Order: crop, gradient, colour, noise, stretch, detail",
+     "Keep the background dark grey and never pure black"
+    ]
+   },
+   {
+    "heading": "Noise reduction",
+    "body": "Reduce noise gently and early, before the strong stretch. Smooth colour noise more than brightness noise. If dust lanes look like plastic, it was too much.",
+    "points": [
+     "More exposure time always beats stronger noise reduction",
+     "Open-source tools: Siril, GraXpert, GIMP",
+     "On the Mac, Siril runs natively"
+    ]
+   }
+  ]
+ }
+]

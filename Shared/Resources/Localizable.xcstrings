@@ -1,0 +1,987 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@  %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@  %2$@"
+          }
+        }
+      }
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ at %@. The countdown is now on your Lock Screen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ at %2$@. The countdown is now on your Lock Screen."
+          }
+        }
+      }
+    },
+    "%@ without Sun or Moon. Full darkness lasts %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ without Sun or Moon. Full darkness lasts %2$@."
+          }
+        }
+      }
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "%lld  %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld  %2$@"
+          }
+        }
+      }
+    },
+    "%lld m above sea level, accurate to %lld m" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld m above sea level, accurate to %2$lld m"
+          }
+        }
+      }
+    },
+    "%lld min" : {
+
+    },
+    "%lld min before" : {
+
+    },
+    "%lld of %lld packed" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld packed"
+          }
+        }
+      }
+    },
+    "%lld%%" : {
+
+    },
+    "%lld%% lit" : {
+
+    },
+    "%lld° above the horizon now" : {
+
+    },
+    "1-inch square (IMX533)" : {
+
+    },
+    "1/1.2-inch (IMX585)" : {
+
+    },
+    "500 rule" : {
+
+    },
+    "A deep blue afternoon sky is a good sign. A milky one is not" : {
+
+    },
+    "A light breeze keeps dew away" : {
+
+    },
+    "APS-C (1.5×)" : {
+
+    },
+    "APS-C Canon (1.6×)" : {
+
+    },
+    "About the numbers" : {
+
+    },
+    "Above 25 km/h stay with wide lenses and a low tripod" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add a reminder" : {
+
+    },
+    "Add an item" : {
+
+    },
+    "After midnight many lamps and shop signs go off" : {
+
+    },
+    "Air temperature" : {
+
+    },
+    "Alarm" : {
+
+    },
+    "Alarms" : {
+
+    },
+    "Alarms are notifications on this device. They stay quiet when the iPhone is in Silent mode, so leave the ringer on for a night shoot. Nightly alarms are planned one week ahead: open the app once a week to keep them going." : {
+
+    },
+    "Alarms cannot ring until you allow notifications for SKY at Night." : {
+
+    },
+    "All" : {
+
+    },
+    "Amateur" : {
+
+    },
+    "Any time you like" : {
+
+    },
+    "Aperture" : {
+
+    },
+    "Astronomical twilight ends" : {
+
+    },
+    "At the time" : {
+
+    },
+    "Avoid roofs, car parks and valleys that give off heat" : {
+
+    },
+    "Bahtinov mask" : {
+
+    },
+    "Battery swap" : {
+
+    },
+    "Beacon (medium)" : {
+
+    },
+    "Below the horizon now" : {
+
+    },
+    "Best for" : {
+
+    },
+    "Best from %@ to %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Best from %1$@ to %2$@"
+          }
+        }
+      }
+    },
+    "Blower and lens cloth" : {
+
+    },
+    "Bortle %lld" : {
+
+    },
+    "Bright suburban" : {
+
+    },
+    "Calibration caps and flat panel" : {
+
+    },
+    "Camera" : {
+
+    },
+    "Camera body, set to raw" : {
+
+    },
+    "Camera, focal length or target" : {
+
+    },
+    "Cameras" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Change the camera battery between exposures and check the free space on the card." : {
+
+    },
+    "Chart of tonight’s darkness, Moon and Milky Way core" : {
+
+    },
+    "Checklist" : {
+
+    },
+    "Choosing a place" : {
+
+    },
+    "City sky" : {
+
+    },
+    "Clear ticks" : {
+
+    },
+    "Closed" : {
+
+    },
+    "Companion kit" : {
+
+    },
+    "Conditions" : {
+
+    },
+    "Crop factor" : {
+
+    },
+    "Dark all night: %@" : {
+
+    },
+    "Dark from" : {
+
+    },
+    "Dark island sky on Mount Zas, Aegean" : {
+
+    },
+    "Dark until" : {
+
+    },
+    "Dark-sky map" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Delete alarm" : {
+
+    },
+    "Device default" : {
+
+    },
+    "Dew heater check" : {
+
+    },
+    "Dew heaters" : {
+
+    },
+    "Dew is likely" : {
+
+    },
+    "Dew is possible" : {
+
+    },
+    "Dew point" : {
+
+    },
+    "Distance from towns matters most, then height, then a clear horizon in the direction of your target." : {
+
+    },
+    "Does not happen here this week" : {
+
+    },
+    "Done" : {
+
+    },
+    "Dropped pin" : {
+
+    },
+    "Edit reminder" : {
+
+    },
+    "Empty memory cards" : {
+
+    },
+    "Enter the values from your weather app or a thermometer. This app does not load weather data." : {
+
+    },
+    "Enthusiast" : {
+
+    },
+    "Estimate" : {
+
+    },
+    "Estimated on this device from the distance to large cities. Villages and local lamps are not counted." : {
+
+    },
+    "Event" : {
+
+    },
+    "Every night" : {
+
+    },
+    "Every night, next %@" : {
+
+    },
+    "Everything" : {
+
+    },
+    "Excellent dark site" : {
+
+    },
+    "Faint targets need good transparency more than good seeing" : {
+
+    },
+    "Feel it on Apple Watch" : {
+
+    },
+    "Feel the alarm" : {
+
+    },
+    "Field Guide" : {
+
+    },
+    "Field of view" : {
+
+    },
+    "Finding your position…" : {
+
+    },
+    "Fine for small prints and screens" : {
+
+    },
+    "First quarter" : {
+
+    },
+    "Five short lessons, from the first exposure to the finished picture. They work without a connection." : {
+
+    },
+    "Focal length" : {
+
+    },
+    "Full Moon" : {
+
+    },
+    "Full darkness" : {
+
+    },
+    "Full darkness ends" : {
+
+    },
+    "Full darkness starts" : {
+
+    },
+    "Full frame" : {
+
+    },
+    "GNU GPL version 3" : {
+
+    },
+    "Gear" : {
+
+    },
+    "Gear Guide" : {
+
+    },
+    "Goes well with" : {
+
+    },
+    "Going from class 6 to class 3 can give the same picture in about a tenth of the time" : {
+
+    },
+    "Good to know" : {
+
+    },
+    "Hang weight from the tripod and take off the lens strap" : {
+
+    },
+    "Highest at %lld° in full darkness." : {
+
+    },
+    "How clear the air is. Haze, dust and thin cloud dim nebulae and galaxies and spread town light." : {
+
+    },
+    "How steady the air is. Poor seeing makes stars twinkle and blurs planets and small galaxies." : {
+
+    },
+    "Humidity" : {
+
+    },
+    "Image scale" : {
+
+    },
+    "In %lld minutes. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "In %1$lld minutes. %2$@"
+          }
+        }
+      }
+    },
+    "Inner city sky" : {
+
+    },
+    "International Dark Sky Park, England" : {
+
+    },
+    "International Dark Sky Park, Greece" : {
+
+    },
+    "International Dark Sky Park, Scotland" : {
+
+    },
+    "International Dark Sky Reserve, Wales" : {
+
+    },
+    "Intervalometer" : {
+
+    },
+    "Islands and headlands give dark sea horizons, but bring wind and salt" : {
+
+    },
+    "Julian date" : {
+
+    },
+    "Keep the heater within reach, because the air cools after midnight." : {
+
+    },
+    "Keep the nearest town behind you. For the Milky Way core in the north, look for a dark southern horizon" : {
+
+    },
+    "Last quarter" : {
+
+    },
+    "Lens or telescope, cleaned" : {
+
+    },
+    "Lenses" : {
+
+    },
+    "Let the telescope cool for 30 to 60 minutes" : {
+
+    },
+    "Licence and source code" : {
+
+    },
+    "Light pollution" : {
+
+    },
+    "Live" : {
+
+    },
+    "Live Activities are off. Switch them on for SKY at Night in the Settings app." : {
+
+    },
+    "Local sidereal time" : {
+
+    },
+    "Location is off, so the last place you chose is used." : {
+
+    },
+    "Lock Screen countdown" : {
+
+    },
+    "Longest shutter time on a fixed tripod" : {
+
+    },
+    "Low risk" : {
+
+    },
+    "Mark as not read" : {
+
+    },
+    "Mark as read" : {
+
+    },
+    "Medium format 44 × 33" : {
+
+    },
+    "Meltemi Apps Ltd" : {
+
+    },
+    "Micro Four Thirds" : {
+
+    },
+    "Milky Way core" : {
+
+    },
+    "Milky Way core rise" : {
+
+    },
+    "Moon" : {
+
+    },
+    "Moon %lld%%" : {
+
+    },
+    "Moon, next full darkness, your next alarm and your coordinates." : {
+
+    },
+    "Moonlight all night" : {
+
+    },
+    "My location" : {
+
+    },
+    "My own items" : {
+
+    },
+    "My own reminder" : {
+
+    },
+    "NPF rule" : {
+
+    },
+    "Nautical twilight ends" : {
+
+    },
+    "New Moon" : {
+
+    },
+    "New reminder" : {
+
+    },
+    "Next: %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Next: %1$@, %2$@"
+          }
+        }
+      }
+    },
+    "No alarms yet" : {
+
+    },
+    "No full darkness" : {
+
+    },
+    "No full darkness soon" : {
+
+    },
+    "No full darkness this week" : {
+
+    },
+    "No full darkness tonight" : {
+
+    },
+    "No position yet. Go outside or choose a place on the map." : {
+
+    },
+    "No tracking, no analytics, no accounts and no servers of ours. Your places, alarms and checklist stay on your devices." : {
+
+    },
+    "None set" : {
+
+    },
+    "Not this week" : {
+
+    },
+    "Not tonight" : {
+
+    },
+    "Not visible tonight" : {
+
+    },
+    "Nothing is due in the next 8 hours, which is the longest countdown the system allows. Try again closer to dusk." : {
+
+    },
+    "Nothing matches" : {
+
+    },
+    "Notifications are off" : {
+
+    },
+    "Now" : {
+
+    },
+    "OK" : {
+
+    },
+    "Off" : {
+
+    },
+    "Offline map of the area" : {
+
+    },
+    "On a star tracker you can expose for minutes. These limits are for a fixed tripod." : {
+
+    },
+    "Once" : {
+
+    },
+    "Only hints of the Milky Way. Use more and shorter exposures, or a dual-band filter on emission nebulae." : {
+
+    },
+    "Open" : {
+
+    },
+    "Open SKY at Night on your watch first. The iPhone vibrated instead." : {
+
+    },
+    "Open Settings" : {
+
+    },
+    "Open large map" : {
+
+    },
+    "Page" : {
+
+    },
+    "Passed" : {
+
+    },
+    "Pick an event below. The time comes from tonight’s sky at %@." : {
+
+    },
+    "Pixel pitch" : {
+
+    },
+    "Plan faint targets around the new Moon" : {
+
+    },
+    "Play sound" : {
+
+    },
+    "Polar alignment window" : {
+
+    },
+    "Polar scope or alignment tool" : {
+
+    },
+    "Power station and cables" : {
+
+    },
+    "Privacy" : {
+
+    },
+    "Privacy policy" : {
+
+    },
+    "Pro" : {
+
+    },
+    "Read" : {
+
+    },
+    "Read the licence" : {
+
+    },
+    "Ready to go" : {
+
+    },
+    "Red headlamp" : {
+
+    },
+    "Red light mode" : {
+
+    },
+    "Red mode" : {
+
+    },
+    "Remind me" : {
+
+    },
+    "Remove %@" : {
+
+    },
+    "Repeat" : {
+
+    },
+    "Rises %@, sets %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rises %1$@, sets %2$@"
+          }
+        }
+      }
+    },
+    "Round stars when you zoom in" : {
+
+    },
+    "Rural sky" : {
+
+    },
+    "Rural to suburban" : {
+
+    },
+    "SKY at Night" : {
+
+    },
+    "SKY at Night is free software under the GNU General Public License, version 3 or later. You may use, study, share and change it." : {
+
+    },
+    "Save" : {
+
+    },
+    "Seeing" : {
+
+    },
+    "Sensor" : {
+
+    },
+    "Sent to your watch." : {
+
+    },
+    "Set alarms on your iPhone. They appear here." : {
+
+    },
+    "Set by you" : {
+
+    },
+    "Settings" : {
+
+    },
+    "Sharp and clear" : {
+
+    },
+    "Shoot your target when it is highest, because you look through less glowing air" : {
+
+    },
+    "Show countdown on Lock Screen" : {
+
+    },
+    "Shutter" : {
+
+    },
+    "Skill level" : {
+
+    },
+    "Someone knows where you are" : {
+
+    },
+    "Sound" : {
+
+    },
+    "Source code on GitHub" : {
+
+    },
+    "Spare batteries, kept warm" : {
+
+    },
+    "Starlight (soft)" : {
+
+    },
+    "Starlight Reserve, 2,396 m, Canary Islands" : {
+
+    },
+    "Start the heater on low and check the front element every half hour." : {
+
+    },
+    "Stay with the Moon, planets, bright clusters and narrowband nebulae, or travel to darker sky." : {
+
+    },
+    "Strong twinkling high overhead means poor seeing" : {
+
+    },
+    "Suburban sky" : {
+
+    },
+    "Suburban to urban" : {
+
+    },
+    "Sun altitude now" : {
+
+    },
+    "Sun, Moon and Milky Way times are calculated on this device with the formulas of Jean Meeus. Expect them to be right within about a minute for a flat horizon. Mountains, weather and haze are not included." : {
+
+    },
+    "Sunrise" : {
+
+    },
+    "Sunset" : {
+
+    },
+    "Support" : {
+
+    },
+    "Switch on the dew heater before the lens reaches the dew point." : {
+
+    },
+    "Switch the heater on now. Under a clear sky glass gets colder than the air." : {
+
+    },
+    "Take the time from the sky" : {
+
+    },
+    "Tap the map to drop your own pin." : {
+
+    },
+    "Target declination" : {
+
+    },
+    "Telescopes" : {
+
+    },
+    "Tell somebody where you are and when you will be back" : {
+
+    },
+    "The Bortle scale runs from 1, a natural sky, to 9, a city centre. Each class you gain saves a lot of exposure time." : {
+
+    },
+    "The Milky Way is clear, with some glow on the horizon. Point away from the glow and shoot above 30°." : {
+
+    },
+    "The Milky Way is visible but washed out low down. Galaxies and nebulae work well with longer total exposure." : {
+
+    },
+    "The Milky Way shows structure to the naked eye. Shoot broadband targets and wide fields without filters." : {
+
+    },
+    "The Moon is up and %lld%% lit. Use narrowband filters or shoot the Moon itself." : {
+
+    },
+    "The Sun stays less than 18° below the horizon. Shoot the Moon, planets or noctilucent clouds." : {
+
+    },
+    "The best nights follow a cold front, when rain has washed the air" : {
+
+    },
+    "The core needs to be 5° up in full darkness. From northern mid-latitudes that happens from about March to September." : {
+
+    },
+    "The countdown could not start. Please try again." : {
+
+    },
+    "The galactic centre is high enough to shoot. Look towards the south from the northern hemisphere." : {
+
+    },
+    "The map pictures come from Apple Maps, so Apple receives the area you look at. Everything else works without a connection." : {
+
+    },
+    "The pole star is out. Level the tripod and align the mount." : {
+
+    },
+    "The sky is fully dark. Take a test frame and check focus." : {
+
+    },
+    "The time is shortest at 0°, the celestial equator, where Orion’s Belt is. Leave it at 0° for wide views. The Milky Way core is at −29°." : {
+
+    },
+    "Theory" : {
+
+    },
+    "These are independent picks. Nobody paid to be listed, and there are no shop links. Check the maker’s page before you buy, because models change." : {
+
+    },
+    "This does not happen at %@ this week. Switch off the sky time to choose your own." : {
+
+    },
+    "Time" : {
+
+    },
+    "Times are in %@." : {
+
+    },
+    "Tonight" : {
+
+    },
+    "Tonight’s sky" : {
+
+    },
+    "Tracker or mount with counterweight" : {
+
+    },
+    "Trackers and mounts" : {
+
+    },
+    "Transparency" : {
+
+    },
+    "Tripod and plate" : {
+
+    },
+    "Truly dark site" : {
+
+    },
+    "Try another level, category or word." : {
+
+    },
+    "Turn red light off" : {
+
+    },
+    "Turn red light on" : {
+
+    },
+    "Turn the Digital Crown to dim" : {
+
+    },
+    "Turns the app, its widgets and the watch app dim red, so your eyes stay used to the dark. Lower the screen brightness as well." : {
+
+    },
+    "Under 15 km/h is fine for most telescopes" : {
+
+    },
+    "Use the estimate" : {
+
+    },
+    "Version %@" : {
+
+    },
+    "Visit in daylight first. Check the path, the ground, the gate times and the phone signal" : {
+
+    },
+    "Wake up (26 seconds)" : {
+
+    },
+    "Waning crescent" : {
+
+    },
+    "Waning gibbous" : {
+
+    },
+    "Warm layers, hat and gloves" : {
+
+    },
+    "Water and a hot drink" : {
+
+    },
+    "Waxing crescent" : {
+
+    },
+    "Waxing gibbous" : {
+
+    },
+    "Why it is recommended" : {
+
+    },
+    "Wide-angle shots are not affected, so use such nights for landscapes" : {
+
+    },
+    "Wind" : {
+
+    },
+    "Wind shakes long lenses long before you feel it as strong." : {
+
+    },
+    "Without Moon" : {
+
+    },
+    "You" : {
+
+    },
+    "Your own title" : {
+
+    },
+    "Your shooting reminder." : {
+
+    }
+  },
+  "version" : "1.0"
+}

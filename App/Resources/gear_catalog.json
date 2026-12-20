@@ -1,0 +1,1471 @@
+[
+ {
+  "id": "seestar-s50",
+  "name": "ZWO Seestar S50",
+  "category": "camera",
+  "levels": [
+   "amateur"
+  ],
+  "headline": "All-in-one smart telescope you run from a phone",
+  "specs": [
+   {
+    "label": "Aperture",
+    "value": "50 mm"
+   },
+   {
+    "label": "Focal length",
+    "value": "250 mm"
+   },
+   {
+    "label": "Focal ratio",
+    "value": "f/5"
+   },
+   {
+    "label": "Sensor",
+    "value": "Sony IMX462, 1920 × 1080"
+   },
+   {
+    "label": "Weight",
+    "value": "about 2.5 kg"
+   }
+  ],
+  "targets": [
+   "Orion Nebula",
+   "Andromeda core",
+   "Moon and Sun with the supplied filter"
+  ],
+  "why": "It finds, tracks and stacks by itself, so a first nebula takes minutes instead of months of learning.",
+  "note": "The field is narrow and the resolution is low, so prints stay small. You cannot change the lens or the sensor.",
+  "goesWith": [
+   "power",
+   "sqm"
+  ]
+ },
+ {
+  "id": "dwarf-3",
+  "name": "DWARFLAB Dwarf 3",
+  "category": "camera",
+  "levels": [
+   "amateur"
+  ],
+  "headline": "Pocket smart telescope for travel",
+  "specs": [
+   {
+    "label": "Aperture",
+    "value": "35 mm"
+   },
+   {
+    "label": "Focal length",
+    "value": "150 mm"
+   },
+   {
+    "label": "Focal ratio",
+    "value": "f/4.3"
+   },
+   {
+    "label": "Sensor",
+    "value": "Sony IMX678, 8.3 MP"
+   },
+   {
+    "label": "Weight",
+    "value": "about 1.35 kg"
+   }
+  ],
+  "targets": [
+   "Large nebulae",
+   "Milky Way star clouds",
+   "Sun and Moon"
+  ],
+  "why": "Light enough for hand luggage, with a wider field and more pixels than most small smart telescopes.",
+  "note": "A tripod is not included. The small aperture needs long stacking times on faint targets.",
+  "goesWith": [
+   "tripod",
+   "power"
+  ]
+ },
+ {
+  "id": "used-dslr",
+  "name": "Nikon D5300 (used)",
+  "category": "camera",
+  "levels": [
+   "amateur"
+  ],
+  "headline": "The low-cost way into deep-sky work",
+  "specs": [
+   {
+    "label": "Sensor",
+    "value": "APS-C CMOS, 24.2 MP"
+   },
+   {
+    "label": "Pixel pitch",
+    "value": "3.9 µm"
+   },
+   {
+    "label": "Weight",
+    "value": "480 g with battery"
+   },
+   {
+    "label": "Screen",
+    "value": "Tilting"
+   }
+  ],
+  "targets": [
+   "Milky Way",
+   "Orion Nebula",
+   "Star trails"
+  ],
+  "why": "Low read noise, a tilting screen and many used bodies on the market. It teaches every basic skill.",
+  "note": "Discontinued, so check the shutter count and the battery door before you buy used.",
+  "goesWith": [
+   "samyang-14",
+   "intervalometer",
+   "star-adventurer"
+  ]
+ },
+ {
+  "id": "sony-a7iii",
+  "name": "Sony α7 III",
+  "category": "camera",
+  "levels": [
+   "amateur",
+   "enthusiast"
+  ],
+  "headline": "Full-frame all-rounder that is easy to find used",
+  "specs": [
+   {
+    "label": "Sensor",
+    "value": "Full frame, back-illuminated, 24.2 MP"
+   },
+   {
+    "label": "Pixel pitch",
+    "value": "5.9 µm"
+   },
+   {
+    "label": "Weight",
+    "value": "650 g with battery"
+   },
+   {
+    "label": "Battery life",
+    "value": "about 710 shots"
+   }
+  ],
+  "targets": [
+   "Milky Way landscapes",
+   "Aurora",
+   "Time-lapse"
+  ],
+  "why": "Large pixels, clean files at ISO 3200 to 6400 and a strong battery for long nights.",
+  "note": "Focus by hand on a bright star at full magnification.",
+  "goesWith": [
+   "sony-20",
+   "sigma-14",
+   "dew"
+  ]
+ },
+ {
+  "id": "canon-r6iii",
+  "name": "Canon EOS R6 Mark III",
+  "category": "camera",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Modern full-frame body for night landscapes",
+  "specs": [
+   {
+    "label": "Sensor",
+    "value": "Full frame CMOS, 32.5 MP"
+   },
+   {
+    "label": "Pixel pitch",
+    "value": "about 5.2 µm"
+   },
+   {
+    "label": "Lens mount",
+    "value": "Canon RF"
+   },
+   {
+    "label": "Stabiliser",
+    "value": "In the body"
+   }
+  ],
+  "targets": [
+   "Milky Way panoramas",
+   "Aurora",
+   "Meteor showers"
+  ],
+  "why": "More detail than older 24 MP bodies while low-light noise stays well controlled.",
+  "note": "Switch the stabiliser and long-exposure noise reduction off when you shoot frames for stacking.",
+  "goesWith": [
+   "dew",
+   "intervalometer"
+  ]
+ },
+ {
+  "id": "nikon-z6iii",
+  "name": "Nikon Z6III",
+  "category": "camera",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Bright viewfinder and useful night tools",
+  "specs": [
+   {
+    "label": "Sensor",
+    "value": "Full frame, partially stacked, 24.5 MP"
+   },
+   {
+    "label": "Pixel pitch",
+    "value": "5.9 µm"
+   },
+   {
+    "label": "Lens mount",
+    "value": "Nikon Z"
+   },
+   {
+    "label": "Weight",
+    "value": "760 g with battery"
+   }
+  ],
+  "targets": [
+   "Milky Way landscapes",
+   "Nightscape video",
+   "Aurora"
+  ],
+  "why": "Starlight View makes framing in the dark simple, and the red display mode protects your eyes.",
+  "note": "Shadows are slightly noisier at base ISO than in the older Z6 II. At astro ISOs the difference is small.",
+  "goesWith": [
+   "sigma-14",
+   "power"
+  ]
+ },
+ {
+  "id": "om3-astro",
+  "name": "OM System OM-3 ASTRO",
+  "category": "camera",
+  "levels": [
+   "enthusiast"
+  ],
+  "headline": "Factory-modified for red hydrogen light",
+  "specs": [
+   {
+    "label": "Sensor",
+    "value": "Micro Four Thirds, stacked, 20.4 MP"
+   },
+   {
+    "label": "Pixel pitch",
+    "value": "3.3 µm"
+   },
+   {
+    "label": "Infrared filter",
+    "value": "Tuned to pass H-alpha"
+   },
+   {
+    "label": "Sealing",
+    "value": "Weather-sealed body"
+   }
+  ],
+  "targets": [
+   "North America Nebula",
+   "Barnard’s Loop",
+   "Milky Way nebulae"
+  ],
+  "why": "Records the deep red of emission nebulae that normal cameras block, in a small weatherproof body.",
+  "note": "Daylight colours shift, so treat it as a second, dedicated night camera.",
+  "goesWith": [
+   "nomad",
+   "filter"
+  ]
+ },
+ {
+  "id": "asi585mc-pro",
+  "name": "ZWO ASI585MC Pro",
+  "category": "camera",
+  "levels": [
+   "enthusiast"
+  ],
+  "headline": "First cooled astronomy camera",
+  "specs": [
+   {
+    "label": "Sensor",
+    "value": "Sony IMX585, 11.2 × 6.3 mm, 8.3 MP"
+   },
+   {
+    "label": "Pixel pitch",
+    "value": "2.9 µm"
+   },
+   {
+    "label": "Read noise",
+    "value": "from about 0.7 e⁻"
+   },
+   {
+    "label": "Full well",
+    "value": "40 ke⁻"
+   }
+  ],
+  "targets": [
+   "Small nebulae",
+   "Galaxies",
+   "Planets with long focal lengths"
+  ],
+  "why": "Sensitive, free of amp glow and able to do both deep-sky and planetary work.",
+  "note": "The small sensor suits focal lengths under 400 mm if you want whole nebulae in the frame.",
+  "goesWith": [
+   "evostar-72",
+   "asiair",
+   "filter"
+  ]
+ },
+ {
+  "id": "asi533mc-pro",
+  "name": "ZWO ASI533MC Pro",
+  "category": "camera",
+  "levels": [
+   "enthusiast"
+  ],
+  "headline": "Square sensor without amp glow",
+  "specs": [
+   {
+    "label": "Sensor",
+    "value": "Sony IMX533, 11.3 × 11.3 mm, 9 MP"
+   },
+   {
+    "label": "Pixel pitch",
+    "value": "3.76 µm"
+   },
+   {
+    "label": "ADC",
+    "value": "14-bit"
+   },
+   {
+    "label": "Full well",
+    "value": "50 ke⁻"
+   }
+  ],
+  "targets": [
+   "Galaxies",
+   "Planetary nebulae",
+   "Star clusters"
+  ],
+  "why": "Clean calibration, easy processing and a square frame that never needs rotating.",
+  "note": "Use it with a short refractor for nebulae or an 8-inch scope for galaxies.",
+  "goesWith": [
+   "redcat-51",
+   "am3",
+   "guide"
+  ]
+ },
+ {
+  "id": "asi2600mc-pro",
+  "name": "ZWO ASI2600MC Pro",
+  "category": "camera",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "The reference cooled colour camera",
+  "specs": [
+   {
+    "label": "Sensor",
+    "value": "Sony IMX571, APS-C, 26 MP"
+   },
+   {
+    "label": "Pixel pitch",
+    "value": "3.76 µm"
+   },
+   {
+    "label": "ADC",
+    "value": "16-bit"
+   },
+   {
+    "label": "Peak quantum efficiency",
+    "value": "about 80%"
+   }
+  ],
+  "targets": [
+   "Wide nebula fields",
+   "Galaxy groups",
+   "Mosaics"
+  ],
+  "why": "A large back-illuminated 16-bit sensor with no amp glow. It matches most modern astrographs.",
+  "note": "A monochrome version with filters collects more per hour under city light, but needs more time and planning.",
+  "goesWith": [
+   "esprit-100",
+   "eq6r",
+   "asiair"
+  ]
+ },
+ {
+  "id": "samyang-14",
+  "name": "Samyang / Rokinon 14 mm f/2.8",
+  "category": "lens",
+  "levels": [
+   "amateur"
+  ],
+  "headline": "Classic low-cost Milky Way lens",
+  "specs": [
+   {
+    "label": "Focal length",
+    "value": "14 mm"
+   },
+   {
+    "label": "Aperture",
+    "value": "f/2.8"
+   },
+   {
+    "label": "Field on full frame",
+    "value": "about 104° × 81°"
+   },
+   {
+    "label": "Focus",
+    "value": "Manual"
+   }
+  ],
+  "targets": [
+   "Milky Way arch",
+   "Star trails",
+   "Aurora"
+  ],
+  "why": "Very wide, sharp enough wide open and well corrected for coma at its price.",
+  "note": "Some copies are decentred. Test yours on stars in all four corners and exchange it if one side is soft.",
+  "goesWith": [
+   "used-dslr",
+   "tripod"
+  ]
+ },
+ {
+  "id": "viltrox-16",
+  "name": "Viltrox AF 16 mm f/1.8",
+  "category": "lens",
+  "levels": [
+   "amateur",
+   "enthusiast"
+  ],
+  "headline": "Fast wide lens at a moderate price",
+  "specs": [
+   {
+    "label": "Focal length",
+    "value": "16 mm"
+   },
+   {
+    "label": "Aperture",
+    "value": "f/1.8"
+   },
+   {
+    "label": "Filter thread",
+    "value": "77 mm"
+   },
+   {
+    "label": "Mounts",
+    "value": "Sony E, Nikon Z, L"
+   }
+  ],
+  "targets": [
+   "Milky Way landscapes",
+   "Aurora",
+   "Meteor showers"
+  ],
+  "why": "More than twice the light of an f/2.8 lens, and it takes normal screw-in filters.",
+  "note": "Stop down to f/2.2 for cleaner corners.",
+  "goesWith": [
+   "sony-a7iii",
+   "filter"
+  ]
+ },
+ {
+  "id": "sony-20",
+  "name": "Sony FE 20 mm f/1.8 G",
+  "category": "lens",
+  "levels": [
+   "enthusiast"
+  ],
+  "headline": "Light, sharp and good against coma",
+  "specs": [
+   {
+    "label": "Focal length",
+    "value": "20 mm"
+   },
+   {
+    "label": "Aperture",
+    "value": "f/1.8"
+   },
+   {
+    "label": "Filter thread",
+    "value": "67 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "373 g"
+   }
+  ],
+  "targets": [
+   "Milky Way core over land",
+   "Aurora",
+   "Time-lapse"
+  ],
+  "why": "Small stars into the corners and low weight for a hike or a small tracker.",
+  "note": "Sony E mount only. Sigma’s 20 mm f/1.4 DG DN is the L-mount alternative.",
+  "goesWith": [
+   "sony-a7iii",
+   "nomad"
+  ]
+ },
+ {
+  "id": "sigma-14",
+  "name": "Sigma 14 mm f/1.4 DG DN Art",
+  "category": "lens",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Built for night skies",
+  "specs": [
+   {
+    "label": "Focal length",
+    "value": "14 mm"
+   },
+   {
+    "label": "Aperture",
+    "value": "f/1.4"
+   },
+   {
+    "label": "Mounts",
+    "value": "Sony E and L"
+   },
+   {
+    "label": "Weight",
+    "value": "about 1,170 g"
+   }
+  ],
+  "targets": [
+   "Milky Way arch",
+   "Aurora",
+   "Meteor showers"
+  ],
+  "why": "The fastest 14 mm there is, with a focus lock switch, a heater-strip retainer and a tripod foot.",
+  "note": "Heavy and front-bulged, so filters go in the rear holder.",
+  "goesWith": [
+   "dew",
+   "tripod"
+  ]
+ },
+ {
+  "id": "samyang-135",
+  "name": "Samyang / Rokinon 135 mm f/2",
+  "category": "lens",
+  "levels": [
+   "amateur",
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "The wide-field bargain",
+  "specs": [
+   {
+    "label": "Focal length",
+    "value": "135 mm"
+   },
+   {
+    "label": "Aperture",
+    "value": "f/2"
+   },
+   {
+    "label": "Clear aperture",
+    "value": "67 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "about 830 g"
+   }
+  ],
+  "targets": [
+   "Rho Ophiuchi",
+   "Andromeda",
+   "North America Nebula",
+   "Orion’s Belt and Sword"
+  ],
+  "why": "Nearly telescope quality at f/2 to f/2.8. On a small tracker it records nebulae in minutes.",
+  "note": "Focus is critical. Use a Bahtinov mask and tape the ring.",
+  "goesWith": [
+   "star-adventurer",
+   "mask",
+   "dew"
+  ]
+ },
+ {
+  "id": "evostar-72",
+  "name": "Sky-Watcher Evostar 72ED DS-Pro",
+  "category": "telescope",
+  "levels": [
+   "amateur",
+   "enthusiast"
+  ],
+  "headline": "Affordable first imaging refractor",
+  "specs": [
+   {
+    "label": "Aperture",
+    "value": "72 mm"
+   },
+   {
+    "label": "Focal length",
+    "value": "420 mm"
+   },
+   {
+    "label": "Focal ratio",
+    "value": "f/5.8"
+   },
+   {
+    "label": "Design",
+    "value": "ED doublet"
+   },
+   {
+    "label": "Weight",
+    "value": "about 2 kg"
+   }
+  ],
+  "targets": [
+   "Orion Nebula",
+   "Andromeda",
+   "Rosette Nebula"
+  ],
+  "why": "Low weight and an ED lens keep the mount and the budget small.",
+  "note": "Add a field flattener for round stars in the corners, and check the focuser for slack.",
+  "goesWith": [
+   "star-adventurer",
+   "guide",
+   "mask"
+  ]
+ },
+ {
+  "id": "redcat-51",
+  "name": "William Optics RedCat 51",
+  "category": "telescope",
+  "levels": [
+   "enthusiast"
+  ],
+  "headline": "Grab-and-go flat-field astrograph",
+  "specs": [
+   {
+    "label": "Aperture",
+    "value": "51 mm"
+   },
+   {
+    "label": "Focal length",
+    "value": "250 mm"
+   },
+   {
+    "label": "Focal ratio",
+    "value": "f/4.9"
+   },
+   {
+    "label": "Design",
+    "value": "Petzval, 4 elements"
+   },
+   {
+    "label": "Image circle",
+    "value": "45 mm"
+   }
+  ],
+  "targets": [
+   "Large nebulae",
+   "Veil Nebula complex",
+   "Comets"
+  ],
+  "why": "Flat to the corner of full frame without extra correctors or spacing to work out.",
+  "note": "Too short for most galaxies.",
+  "goesWith": [
+   "star-adventurer",
+   "asi533mc-pro",
+   "filter"
+  ]
+ },
+ {
+  "id": "fra400",
+  "name": "Askar FRA400",
+  "category": "telescope",
+  "levels": [
+   "enthusiast"
+  ],
+  "headline": "Flat field with a little more reach",
+  "specs": [
+   {
+    "label": "Aperture",
+    "value": "72 mm"
+   },
+   {
+    "label": "Focal length",
+    "value": "400 mm"
+   },
+   {
+    "label": "Focal ratio",
+    "value": "f/5.6"
+   },
+   {
+    "label": "Design",
+    "value": "Quintuplet Petzval"
+   },
+   {
+    "label": "Image circle",
+    "value": "44 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "about 3.2 kg with rings"
+   }
+  ],
+  "targets": [
+   "Andromeda",
+   "Heart and Soul",
+   "Pleiades"
+  ],
+  "why": "Covers full frame without a flattener, and an optional reducer makes it faster.",
+  "note": "Plan for 5 to 6 kg with camera and guide scope.",
+  "goesWith": [
+   "am3",
+   "asi2600mc-pro",
+   "asiair"
+  ]
+ },
+ {
+  "id": "esprit-100",
+  "name": "Sky-Watcher Esprit 100ED",
+  "category": "telescope",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Serious triplet for colour-free stars",
+  "specs": [
+   {
+    "label": "Aperture",
+    "value": "100 mm"
+   },
+   {
+    "label": "Focal length",
+    "value": "550 mm"
+   },
+   {
+    "label": "Focal ratio",
+    "value": "f/5.5"
+   },
+   {
+    "label": "Design",
+    "value": "ED triplet with field flattener"
+   },
+   {
+    "label": "Weight",
+    "value": "about 6.3 kg"
+   }
+  ],
+  "targets": [
+   "Nebulae in detail",
+   "Galaxy groups",
+   "Mosaics"
+  ],
+  "why": "Excellent correction and a matched flattener in the box, for much less than premium Japanese glass.",
+  "note": "With the camera it needs a mount rated for at least 15 kg.",
+  "goesWith": [
+   "eq6r",
+   "asi2600mc-pro",
+   "guide"
+  ]
+ },
+ {
+  "id": "quattro-200",
+  "name": "Sky-Watcher Quattro 200P",
+  "category": "telescope",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Fast 8-inch imaging Newtonian",
+  "specs": [
+   {
+    "label": "Aperture",
+    "value": "203 mm"
+   },
+   {
+    "label": "Focal length",
+    "value": "800 mm"
+   },
+   {
+    "label": "Focal ratio",
+    "value": "f/3.9"
+   },
+   {
+    "label": "Design",
+    "value": "Newtonian"
+   },
+   {
+    "label": "Weight",
+    "value": "about 9.5 kg with accessories"
+   }
+  ],
+  "targets": [
+   "Galaxies",
+   "Reflection nebulae",
+   "Small emission nebulae"
+  ],
+  "why": "More light per pound than anything else in this list.",
+  "note": "Needs a coma corrector, regular collimation and shelter from wind.",
+  "goesWith": [
+   "eq6r",
+   "collimator",
+   "guide"
+  ]
+ },
+ {
+  "id": "edgehd-8",
+  "name": "Celestron EdgeHD 8",
+  "category": "telescope",
+  "levels": [
+   "pro"
+  ],
+  "headline": "Long focal length for small targets",
+  "specs": [
+   {
+    "label": "Aperture",
+    "value": "203 mm"
+   },
+   {
+    "label": "Focal length",
+    "value": "2,032 mm"
+   },
+   {
+    "label": "Focal ratio",
+    "value": "f/10"
+   },
+   {
+    "label": "Design",
+    "value": "Aplanatic Schmidt-Cassegrain"
+   },
+   {
+    "label": "Weight",
+    "value": "6.35 kg"
+   }
+  ],
+  "targets": [
+   "Planets",
+   "Small galaxies",
+   "Planetary nebulae"
+  ],
+  "why": "Planets at full length, galaxies with the 0.7× reducer and very fast work with a HyperStar lens.",
+  "note": "At this focal length guiding through an off-axis guider is the reliable choice.",
+  "goesWith": [
+   "eq6r",
+   "guide",
+   "dew"
+  ]
+ },
+ {
+  "id": "rasa-8",
+  "name": "Celestron RASA 8",
+  "category": "telescope",
+  "levels": [
+   "pro"
+  ],
+  "headline": "f/2 astrograph for short nights",
+  "specs": [
+   {
+    "label": "Aperture",
+    "value": "203 mm"
+   },
+   {
+    "label": "Focal length",
+    "value": "400 mm"
+   },
+   {
+    "label": "Focal ratio",
+    "value": "f/2"
+   },
+   {
+    "label": "Design",
+    "value": "Rowe-Ackermann Schmidt"
+   },
+   {
+    "label": "Weight",
+    "value": "7.7 kg"
+   }
+  ],
+  "targets": [
+   "Faint nebulae",
+   "Dust clouds",
+   "Comets"
+  ],
+  "why": "Collects in one hour what an f/5.6 refractor needs about eight hours for.",
+  "note": "The camera sits in front of the lens, so it needs a small round body. Focus and tilt must be exact.",
+  "goesWith": [
+   "asi533mc-pro",
+   "am5n",
+   "filter"
+  ]
+ },
+ {
+  "id": "nomad",
+  "name": "Move Shoot Move Nomad",
+  "category": "mount",
+  "levels": [
+   "amateur"
+  ],
+  "headline": "Star tracker for a jacket pocket",
+  "specs": [
+   {
+    "label": "Payload",
+    "value": "about 3.2 kg"
+   },
+   {
+    "label": "Weight",
+    "value": "under 0.5 kg"
+   },
+   {
+    "label": "Alignment",
+    "value": "Laser or polar scope"
+   },
+   {
+    "label": "Best focal length",
+    "value": "up to about 85 mm"
+   }
+  ],
+  "targets": [
+   "Tracked Milky Way",
+   "Wide nebula fields"
+  ],
+  "why": "Small enough to take on every trip, and it lets you expose for minutes instead of seconds.",
+  "note": "Laser pointers are restricted in many countries and near airports. The polar scope is the safe choice.",
+  "goesWith": [
+   "sony-20",
+   "tripod"
+  ]
+ },
+ {
+  "id": "skyguider",
+  "name": "iOptron SkyGuider Pro",
+  "category": "mount",
+  "levels": [
+   "amateur",
+   "enthusiast"
+  ],
+  "headline": "Compact tracker with guiding port",
+  "specs": [
+   {
+    "label": "Payload",
+    "value": "5 kg with counterweight"
+   },
+   {
+    "label": "Weight",
+    "value": "1.45 kg with base"
+   },
+   {
+    "label": "Guiding",
+    "value": "Right ascension"
+   },
+   {
+    "label": "Battery",
+    "value": "Built in"
+   }
+  ],
+  "targets": [
+   "Milky Way nebulae",
+   "Andromeda",
+   "Orion"
+  ],
+  "why": "Carries a telephoto lens or a small refractor and runs all night from its own battery.",
+  "note": "It has no go-to, so you find targets by eye or with plate solving on a computer.",
+  "goesWith": [
+   "samyang-135",
+   "redcat-51"
+  ]
+ },
+ {
+  "id": "star-adventurer",
+  "name": "Sky-Watcher Star Adventurer GTi",
+  "category": "mount",
+  "levels": [
+   "amateur",
+   "enthusiast"
+  ],
+  "headline": "Small go-to mount that grows with you",
+  "specs": [
+   {
+    "label": "Payload",
+    "value": "5 kg"
+   },
+   {
+    "label": "Head weight",
+    "value": "2.6 kg"
+   },
+   {
+    "label": "Go-to",
+    "value": "Both axes, Wi-Fi control"
+   },
+   {
+    "label": "Guiding",
+    "value": "Both axes"
+   }
+  ],
+  "targets": [
+   "Large nebulae",
+   "Andromeda",
+   "Comets"
+  ],
+  "why": "Finds targets itself and accepts full guiding, at close to star-tracker size.",
+  "note": "Keep the load under about 3.5 kg for exposures longer than two minutes.",
+  "goesWith": [
+   "samyang-135",
+   "redcat-51",
+   "asiair"
+  ]
+ },
+ {
+  "id": "am3",
+  "name": "ZWO AM3",
+  "category": "mount",
+  "levels": [
+   "enthusiast"
+  ],
+  "headline": "Light strain-wave mount",
+  "specs": [
+   {
+    "label": "Payload",
+    "value": "8 kg, or 13 kg with counterweight"
+   },
+   {
+    "label": "Head weight",
+    "value": "about 3.9 kg"
+   },
+   {
+    "label": "Drive",
+    "value": "Strain wave, both axes"
+   },
+   {
+    "label": "Balancing",
+    "value": "Not needed"
+   }
+  ],
+  "targets": [
+   "Nebulae with small refractors",
+   "Travel to dark sites"
+  ],
+  "why": "No counterweight to carry and quick to set up in the dark.",
+  "note": "Strain-wave mounts must be guided with short guide exposures of about one second.",
+  "goesWith": [
+   "fra400",
+   "asiair",
+   "guide"
+  ]
+ },
+ {
+  "id": "eq6r",
+  "name": "Sky-Watcher EQ6-R Pro",
+  "category": "mount",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "The dependable heavy mount",
+  "specs": [
+   {
+    "label": "Payload",
+    "value": "20 kg"
+   },
+   {
+    "label": "Head weight",
+    "value": "17.3 kg"
+   },
+   {
+    "label": "Drive",
+    "value": "Belt"
+   },
+   {
+    "label": "Tripod weight",
+    "value": "7.5 kg"
+   }
+  ],
+  "targets": [
+   "Galaxies",
+   "Long exposures with large telescopes"
+  ],
+  "why": "Carries an 8-inch telescope steadily, with a large community and good software support.",
+  "note": "Heavy. It is happiest in a garden or a permanent pier.",
+  "goesWith": [
+   "esprit-100",
+   "quattro-200",
+   "edgehd-8"
+  ]
+ },
+ {
+  "id": "am5n",
+  "name": "ZWO AM5N",
+  "category": "mount",
+  "levels": [
+   "pro"
+  ],
+  "headline": "High payload that still travels",
+  "specs": [
+   {
+    "label": "Payload",
+    "value": "15 kg, or 20 kg with counterweight"
+   },
+   {
+    "label": "Head weight",
+    "value": "about 5.5 kg"
+   },
+   {
+    "label": "Drive",
+    "value": "Strain wave, both axes"
+   },
+   {
+    "label": "Balancing",
+    "value": "Not needed"
+   }
+  ],
+  "targets": [
+   "Remote dark sites",
+   "Fast astrographs"
+  ],
+  "why": "One-hand weight with the payload of a mount three times heavier.",
+  "note": "Use the counterweight or a wide pier base with heavy loads, because the tripod can tip.",
+  "goesWith": [
+   "rasa-8",
+   "asiair",
+   "guide"
+  ]
+ },
+ {
+  "id": "tripod",
+  "name": "Solid tripod with a hook",
+  "category": "kit",
+  "levels": [
+   "amateur",
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "The base of every sharp frame",
+  "specs": [
+   {
+    "label": "Load rating",
+    "value": "at least 3 times your kit"
+   },
+   {
+    "label": "Leg diameter",
+    "value": "28 mm or more"
+   },
+   {
+    "label": "Feet",
+    "value": "Spikes for soft ground"
+   }
+  ],
+  "targets": [
+   "Everything"
+  ],
+  "why": "Vibration ruins more frames than noise does.",
+  "note": "Keep the centre column down and hang your bag low from the hook.",
+  "goesWith": []
+ },
+ {
+  "id": "dew",
+  "name": "Dew heater strip",
+  "category": "kit",
+  "levels": [
+   "amateur",
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Keeps the front glass clear",
+  "specs": [
+   {
+    "label": "Power",
+    "value": "5 V USB or 12 V"
+   },
+   {
+    "label": "Use",
+    "value": "From sunset, low setting"
+   },
+   {
+    "label": "Placement",
+    "value": "Next to the front element"
+   }
+  ],
+  "targets": [
+   "Humid nights",
+   "Coast and valley sites"
+  ],
+  "why": "Fogged glass ends a session without warning.",
+  "note": "Low power early works better than full power late. Too much heat blurs stars.",
+  "goesWith": [
+   "power"
+  ]
+ },
+ {
+  "id": "intervalometer",
+  "name": "Intervalometer",
+  "category": "kit",
+  "levels": [
+   "amateur",
+   "enthusiast"
+  ],
+  "headline": "Repeats exposures without touching the camera",
+  "specs": [
+   {
+    "label": "Gap between frames",
+    "value": "1 to 2 s"
+   },
+   {
+    "label": "Connection",
+    "value": "Matches your camera’s remote port"
+   },
+   {
+    "label": "Spare",
+    "value": "Second battery"
+   }
+  ],
+  "targets": [
+   "Star trails",
+   "Stacking",
+   "Time-lapse"
+  ],
+  "why": "Dozens of equal frames are the raw material for a clean stack.",
+  "note": "Many recent cameras have one built in. Look in the shooting menu first.",
+  "goesWith": []
+ },
+ {
+  "id": "headlamp",
+  "name": "Red headlamp",
+  "category": "kit",
+  "levels": [
+   "amateur",
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Light that keeps your night vision",
+  "specs": [
+   {
+    "label": "Colour",
+    "value": "Deep red, 620 nm or longer"
+   },
+   {
+    "label": "Brightness",
+    "value": "Dimmable to almost nothing"
+   }
+  ],
+  "targets": [
+   "Every field trip"
+  ],
+  "why": "Eyes need 20 to 30 minutes to adapt and lose it in a second of white light.",
+  "note": "Choose one that starts in red, not one that passes through white.",
+  "goesWith": []
+ },
+ {
+  "id": "mask",
+  "name": "Bahtinov mask",
+  "category": "kit",
+  "levels": [
+   "amateur",
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Exact focus in one minute",
+  "specs": [
+   {
+    "label": "Fit",
+    "value": "Lens hood or dew shield diameter"
+   },
+   {
+    "label": "Use on",
+    "value": "A bright star, 2 to 5 s exposures"
+   }
+  ],
+  "targets": [
+   "Lenses from 50 mm",
+   "Every telescope"
+  ],
+  "why": "The middle spike sits exactly between the other two when focus is right.",
+  "note": "Take it off before the first real frame, and check focus again when the temperature drops by 3 °C.",
+  "goesWith": []
+ },
+ {
+  "id": "filter",
+  "name": "Dual-band filter",
+  "category": "kit",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Nebulae from a town",
+  "specs": [
+   {
+    "label": "Passes",
+    "value": "H-alpha 656 nm and O III 501 nm"
+   },
+   {
+    "label": "Bandwidth",
+    "value": "3 to 7 nm for bright skies"
+   },
+   {
+    "label": "Use with",
+    "value": "Colour cameras"
+   }
+  ],
+  "targets": [
+   "Emission nebulae",
+   "Supernova remnants"
+  ],
+  "why": "Cuts most street light and moonlight while the nebula stays.",
+  "note": "It does not help on galaxies, clusters or the Milky Way, which shine in all colours.",
+  "goesWith": []
+ },
+ {
+  "id": "guide",
+  "name": "Guide scope and camera",
+  "category": "kit",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Round stars in long exposures",
+  "specs": [
+   {
+    "label": "Guide scope",
+    "value": "30 to 50 mm aperture"
+   },
+   {
+    "label": "Guide camera",
+    "value": "Mono, small pixels"
+   },
+   {
+    "label": "Software",
+    "value": "PHD2 or a mount controller"
+   }
+  ],
+  "targets": [
+   "Exposures over 2 minutes",
+   "Focal lengths over 200 mm"
+  ],
+  "why": "Corrects the mount many times a minute and allows dithering between frames.",
+  "note": "Fix it firmly to the telescope. A guide scope that bends gives trails even with good numbers.",
+  "goesWith": []
+ },
+ {
+  "id": "asiair",
+  "name": "ZWO ASIAIR controller",
+  "category": "kit",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Runs the whole session from a tablet",
+  "specs": [
+   {
+    "label": "Controls",
+    "value": "Camera, mount, focuser, guiding"
+   },
+   {
+    "label": "Finds targets",
+    "value": "Plate solving"
+   },
+   {
+    "label": "Power outputs",
+    "value": "Four, 12 V"
+   }
+  ],
+  "targets": [
+   "Deep-sky sessions"
+  ],
+  "why": "Polar alignment, focus, guiding and sequences in one place, without a laptop in the dew.",
+  "note": "Works only with ZWO cameras and supported DSLRs. N.I.N.A. is a free, open-source choice on Windows.",
+  "goesWith": [
+   "power"
+  ]
+ },
+ {
+  "id": "power",
+  "name": "Portable power station",
+  "category": "kit",
+  "levels": [
+   "amateur",
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "A full night away from mains power",
+  "specs": [
+   {
+    "label": "Capacity",
+    "value": "300 Wh or more for a cooled rig"
+   },
+   {
+    "label": "Chemistry",
+    "value": "LiFePO₄ lasts longest"
+   },
+   {
+    "label": "Outputs",
+    "value": "Regulated 12 V and USB-C"
+   }
+  ],
+  "targets": [
+   "Remote sites"
+  ],
+  "why": "Cooling, dew heaters and a mount together use about 30 to 50 W.",
+  "note": "Cold cuts the capacity. Keep it off the ground and insulated.",
+  "goesWith": []
+ },
+ {
+  "id": "collimator",
+  "name": "Laser or Cheshire collimator",
+  "category": "kit",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Lines up the mirrors",
+  "specs": [
+   {
+    "label": "For",
+    "value": "Newtonian telescopes"
+   },
+   {
+    "label": "When",
+    "value": "After every car trip"
+   },
+   {
+    "label": "Final check",
+    "value": "A slightly defocused star"
+   }
+  ],
+  "targets": [
+   "Fast Newtonians"
+  ],
+  "why": "At f/4 even a small error gives comet-shaped stars on one side.",
+  "note": "Collimate the laser itself first by turning it in the focuser.",
+  "goesWith": []
+ },
+ {
+  "id": "sqm",
+  "name": "Sky quality meter",
+  "category": "kit",
+  "levels": [
+   "enthusiast",
+   "pro"
+  ],
+  "headline": "Measures how dark your sky is",
+  "specs": [
+   {
+    "label": "Reading",
+    "value": "Magnitudes per square arcsecond"
+   },
+   {
+    "label": "Natural sky",
+    "value": "about 22.0"
+   },
+   {
+    "label": "City centre",
+    "value": "18 or less"
+   }
+  ],
+  "targets": [
+   "Comparing sites"
+  ],
+  "why": "A number tells you whether another hour of driving is worth it.",
+  "note": "Measure at the zenith without Moon, and enter the class on the Tonight tab.",
+  "goesWith": []
+ }
+]

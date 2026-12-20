@@ -1,0 +1,142 @@
+name: SKYatNight
+options:
+  bundleIdPrefix: uk.co.meltemiapps
+  deploymentTarget: {iOS: "18.0", watchOS: "11.0"}
+  developmentLanguage: en
+  createIntermediateGroups: true
+
+configFiles: {Debug: Config/App.xcconfig, Release: Config/App.xcconfig}
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    SWIFT_TREAT_WARNINGS_AS_ERRORS: YES
+    CODE_SIGN_STYLE: Automatic
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS: NO
+
+x-info: &info
+  CFBundleDisplayName: $(APP_DISPLAY_NAME)
+  CFBundleShortVersionString: $(MARKETING_VERSION)
+  CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+  ITSAppUsesNonExemptEncryption: false
+  NSHumanReadableCopyright: "© 2026 Meltemi Apps Ltd. GPL-3.0-or-later."
+
+targets:
+  SKYatNight:
+    type: application
+    platform: iOS
+    sources: [App, Shared, SharedApp, {path: LICENSE, buildPhase: resources}]
+    dependencies:
+      - target: SKYatNightWidgets
+      - target: SKYatNightWatch
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID)
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    entitlements:
+      path: Config/App.entitlements
+      properties:
+        com.apple.security.application-groups: [group.$(APP_ID)]
+        com.apple.developer.usernotifications.time-sensitive: true
+    info:
+      path: Config/Info/App.plist
+      properties:
+        <<: *info
+        LSApplicationCategoryType: public.app-category.photo-video
+        NSSupportsLiveActivities: true
+        NSUserNotificationAlertStyle: alert
+        NSLocationWhenInUseUsageDescription: "Your position is used on this device to work out twilight, the Moon and the Milky Way for where you are. It is never sent to us."
+        UILaunchScreen: {UIColorName: LaunchBackground}
+        CFBundleURLTypes: [{CFBundleURLName: $(APP_ID), CFBundleURLSchemes: [skyatnight]}]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+
+  SKYatNightWidgets:
+    type: app-extension
+    platform: iOS
+    sources: [Widgets, WidgetsShared, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).widgets
+        TARGETED_DEVICE_FAMILY: "1,2"
+    entitlements:
+      path: Config/Widgets.entitlements
+      properties: {com.apple.security.application-groups: [group.$(APP_ID)]}
+    info:
+      path: Config/Info/Widgets.plist
+      properties:
+        <<: *info
+        NSExtension: {NSExtensionPointIdentifier: com.apple.widgetkit-extension}
+
+  SKYatNightWatch:
+    type: application
+    platform: watchOS
+    sources: [Watch, Shared, SharedApp]
+    dependencies:
+      - target: SKYatNightWatchWidgets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).watchkitapp
+        TARGETED_DEVICE_FAMILY: "4"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SKIP_INSTALL: YES
+    entitlements:
+      path: Config/Watch.entitlements
+      properties: {com.apple.security.application-groups: [group.$(APP_ID)]}
+    info:
+      path: Config/Info/Watch.plist
+      properties:
+        <<: *info
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: $(APP_ID)
+
+  SKYatNightWatchWidgets:
+    type: app-extension
+    platform: watchOS
+    sources: [WatchWidgets, WidgetsShared, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).watchkitapp.widgets
+        TARGETED_DEVICE_FAMILY: "4"
+    entitlements:
+      path: Config/WatchWidgets.entitlements
+      properties: {com.apple.security.application-groups: [group.$(APP_ID)]}
+    info:
+      path: Config/Info/WatchWidgets.plist
+      properties:
+        <<: *info
+        NSExtension: {NSExtensionPointIdentifier: com.apple.widgetkit-extension}
+
+  SKYatNightTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies: [{target: SKYatNight}]
+    settings: {base: {PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).tests, GENERATE_INFOPLIST_FILE: YES}}
+
+  SKYatNightUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies: [{target: SKYatNight}]
+    settings: {base: {PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).uitests, GENERATE_INFOPLIST_FILE: YES}}
+
+schemes:
+  SKYatNight:
+    build:
+      targets: {SKYatNight: all, SKYatNightTests: [test], SKYatNightUITests: [test]}
+    test:
+      targets: [{name: SKYatNightTests, parallelizable: false}, {name: SKYatNightUITests, parallelizable: false}]
+    archive: {config: Release}
+  SKYatNightWatch:
+    build:
+      targets: {SKYatNightWatch: all}
