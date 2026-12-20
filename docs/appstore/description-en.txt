@@ -1,0 +1,30 @@
+Meltemi Astrophotography tells you when tonight is worth setting up for. See when the sky is truly dark, when the Moon is out of the way and when the Milky Way core is up, then plan the shoot around it. It is for beginners and professionals, and it is free, open source and private.
+
+TONIGHT
+One chart shows the whole night: twilight, full darkness, the Moon and the Milky Way core, with the best hours picked out. Below it are sunset and sunrise, the Moon's phase and times, and an estimate of how dark the place is on the Bortle scale.
+
+DARK-SKY MAP
+Use your own position, choose a dark-sky place in Wales, Scotland, La Palma or the Cyclades, or tap the map to drop a pin. Latitude and longitude are always on screen.
+
+ALARMS THAT FOLLOW THE SKY
+Set a reminder for the end of twilight, the rise of the Milky Way core, polar alignment, the dew heater or a battery swap. The app works out the time for your place, once or every night. Alarms arrive as notifications, so silent mode, Focus and low volume can keep them quiet.
+
+FIELD GUIDE
+Find the longest shutter time that keeps stars round with the NPF and 500 rules. Work out the dew point, read advice on transparency, seeing, wind and light pollution, and tick off a packing list.
+
+GEAR GUIDE
+Compare cameras, lenses, telescopes, mounts and companion kit for amateur, enthusiast and pro, with specifications, best targets and the reason for each choice. There are no adverts and no paid placements.
+
+THEORY
+Five short lessons cover exposure, calibration frames, field of view and image scale, polar alignment and guiding, and stacking. They work without a connection.
+
+RED LIGHT MODE
+Turn the app, its widgets and the watch app dim red, so your eyes stay used to the dark.
+
+WIDGETS AND APPLE WATCH
+Keep the Moon, the next twilight and your next alarm on the Home Screen, the Lock Screen and your watch face. A Live Activity counts down to darkness. The Apple Watch app shows tonight's sky, your alarms and a red light.
+
+PRIVATE AND OPEN
+No account, no analytics, no adverts, no tracking and no data collection. Everything is calculated on your device. Only the map needs a connection: it is Apple Maps. Meltemi Astrophotography is free software under the GNU GPL version 3.
+
+Times assume a flat horizon. The app does not include a weather forecast.

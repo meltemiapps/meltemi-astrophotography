@@ -1,0 +1,29 @@
+SCREEN RECORDING
+Attached. Recorded on a physical iPhone running the latest iOS with this build, starting from launch.
+
+1. PURPOSE AND AUDIENCE
+Meltemi Astrophotography is a free, open-source (GNU GPLv3) planner for people who photograph the night sky, from beginners to professionals. It answers one question: when, tonight, is it dark enough to shoot? It shows twilight, the Moon and the Milky Way core for a chosen place, sets reminders from those times, and adds a shutter calculator, a gear guide, a packing list and short lessons.
+
+2. HOW TO TEST
+No account or sign-in is needed.
+1. Tonight: the app opens on Eryri / Snowdonia, so location access is not needed. Scroll to see the night chart, map, Moon, Bortle estimate and times. Choose another place from the row under the map, or open the large map and tap it to drop a pin. "My location" asks for location access (When In Use).
+2. "Show countdown on Lock Screen", at the end of the Tonight page, starts a Live Activity.
+3. Gear: filter by level and category, then open an item.
+4. Alarms: tap "Astronomical twilight ends", then Save. The app asks for notification permission the first time. To see an alarm quickly, choose "My own reminder" and set a time a minute or two ahead.
+5. Field Guide: Shutter (change focal length, aperture and sensor), Conditions (dew point) and Checklist.
+6. Theory: open a lesson.
+7. The eye button turns red light mode on and off. The gear button opens Settings, with the privacy statement and licence.
+8. Widgets: add the "Meltemi Astro" widgets from the Home Screen or Lock Screen gallery.
+9. Apple Watch: Tonight, Alarms and Light pages.
+Alarms are local notifications, so silent mode, Focus or low volume can keep them quiet. The Alarms page says so.
+
+3. EXTERNAL SERVICES
+Apple Maps (MapKit) draws the map. There are no other services, no servers of ours and no third-party code. Sun, Moon and Milky Way times are calculated on the device. Apple frameworks: SwiftUI, MapKit, CoreLocation, WidgetKit, ActivityKit, UserNotifications, WatchConnectivity.
+
+4. REGIONAL DIFFERENCES
+None. The app works the same in every region offered. China mainland is excluded.
+
+5. REGULATED INDUSTRY / THIRD-PARTY MATERIAL
+Not applicable. The gear guide names products only to identify them. It has our own text and published specifications, with no manufacturer logos, pictures, shop links, adverts or payment for inclusion.
+
+No accounts, no In-App Purchases, no paid features and no user-generated content shared with other users.
