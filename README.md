@@ -1,5 +1,9 @@
 # Meltemi Astrophotography
 
+<a href="https://apps.apple.com/app/id6849789684"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+
+Website: [meltemiapps.co.uk/meltemi-astrophotography](https://meltemiapps.co.uk/meltemi-astrophotography/)
+
 Astrophotography planner for iPhone, iPad and Apple Watch, by Meltemi Apps Ltd. For beginners and professionals.
 
 - **Tonight:** darkness, Moon and Milky Way core for any place, on a chart of the whole night. Map with live coordinates, dark-sky places, your own pin, and an estimated Bortle class
